@@ -1,0 +1,17 @@
+{
+  "name": "medsense-consultants",
+  "version": "1.0.0",
+  "description": "MedSense Consultants - Hospital Pharmacy Consulting Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "author": "MedSense Consultants",
+  "license": "ISC"
+}
